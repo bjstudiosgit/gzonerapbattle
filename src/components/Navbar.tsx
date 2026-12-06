@@ -17,7 +17,7 @@ export default function Navbar() {
     { name: "Apply", href: "/apply", icon: FileText },
     { name: "Tickets", href: "/events", icon: Ticket },
     { name: "GZone Museum", href: "/museum", icon: Gavel },
-    { name: "Backstage", href: "/backstage", icon: DoorOpen },
+    { name: "Membership", href: "/membership", icon: DoorOpen },
   ];
 
   const isHome = location.pathname === "/";

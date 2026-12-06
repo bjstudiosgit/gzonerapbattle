@@ -53,9 +53,9 @@ export default function BackstagePage() {
 
   return (
     <main className={`backstage-page${session ? " backstage-members" : " backstage-public"}`}>
-      <Helmet><title>Backstage | The Gzone</title><meta name="description" content="The Gzone members’ area. Sign in for exclusive videos, behind-the-scenes footage and updates from the crew." /></Helmet>
+      <Helmet><title>Membership | The Gzone</title><meta name="description" content="The Gzone members’ area. Sign in for exclusive videos, behind-the-scenes footage and updates from the crew." /></Helmet>
       <div className="backstage-shell">
-        {!session && pendingMuseumReturn() && <p className="backstage-message">Sign in to bid on gingaBay. We’ll take you back to your item after you’ve signed in and chosen your Gzone username.</p>}
+        {!session && pendingMuseumReturn() && <p className="backstage-message">Sign in to bid in the GZone Museum. We’ll take you back to your item after you’ve signed in and chosen your Gzone username.</p>}
         {session ? <>
           <BackstageAccount key={session.user.id} session={session} busy={busy} onSignOut={leave} signOutError={error}>
             {profile => <MembersArea session={session} username={profile.username} />}
@@ -66,7 +66,7 @@ export default function BackstagePage() {
               <div className="backstage-hero-portrait" aria-hidden="true"><span>UNFILTERED.</span><img src="/portraits/ginga-jay-updated-2026.png" alt="" width={1320} height={1191} fetchPriority="high" /></div>
               <div className="backstage-hero-intro">
                 <p className="backstage-entrance-label">THE GZONE MEMBERS’ AREA</p>
-                <h1 id="backstage-heading">BACK<span>STAGE<span className="backstage-period">.</span></span></h1>
+                <h1 id="backstage-heading">MEMBER<span>SHIP<span className="backstage-period">.</span></span></h1>
                 <p className="backstage-hero-description">The battle ends. The reactions don’t.<br />Get inside for raw reactions, exclusive footage and Gzone moments you won’t find anywhere else!</p>
               </div>
             </div>
@@ -84,7 +84,7 @@ export default function BackstagePage() {
                 <PassPreview />
                 <label className="backstage-opt-in"><input type="checkbox" checked={updates} onChange={event => setUpdates(event.target.checked)} /><span>Send me Gzone drops, event news and extras.<small>Optional. Unsubscribe whenever you want.</small></span></label>
                 {error && <p className="backstage-pass-error" role="alert">{error}</p>}
-                <p className="backstage-pass-privacy">You’re in control. Sign in with Google and choose whether to receive emails. Unsubscribe anytime in Backstage — your access stays yours.<br />Read our <Link to="/privacy">privacy policy</Link>.</p>
+                <p className="backstage-pass-privacy">You’re in control. Sign in with Google and choose whether to receive emails. Unsubscribe anytime in your membership settings — your access stays yours.<br />Read our <Link to="/privacy">privacy policy</Link>.</p>
                 <div className="backstage-pass-stub"><div className="backstage-barcode" aria-hidden="true" /><LockKeyhole size={20} aria-hidden="true" /></div>
               </div>
             </div>

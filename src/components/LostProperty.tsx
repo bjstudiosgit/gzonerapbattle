@@ -100,7 +100,7 @@ export default function LostProperty() {
         <div className="gbay-brand"><h1>GZone <span>Museum</span><span className="gbay-dot">.</span></h1><span className="gbay-beta">BETA</span></div>
         <div className="gbay-intro"><h2>FIND IT. BID ON IT. EXPLAIN IT LATER.</h2><p>Welcome to the GZone Museum — bid on authentic props used in Gzone battles. Fancy Tymeless’s fake beard, Btizz’s melon, or Gramz’s balloons and flowers? Get involved from <strong>99p</strong>, with bids rising just <strong>20p</strong> at a time. Sign in, pick your piece of Gzone history, and outbid your mates.</p></div>
       </header>
-      <div className="gbay-members-strip"><Gavel size={19} /><p>{session ? 'Your bids are saved to your Gzone account.' : 'Bidding requires a Gzone membership. Join with Google; no payment details are collected.'}</p><Link to="/backstage/settings">{session ? 'View my bids' : 'Sign in / join Gzone'} <ArrowRight size={15} /></Link></div>
+      <div className="gbay-members-strip"><Gavel size={19} /><p>{session ? 'Your bids are saved to your Gzone account.' : 'Bidding requires a Gzone membership. Join with Google; no payment details are collected.'}</p><Link to="/membership/settings">{session ? 'View my bids' : 'Sign in / join Gzone'} <ArrowRight size={15} /></Link></div>
       <section aria-labelledby="gbay-items-title" className="gbay-catalogue">
         <div className="gbay-section-title"><h2 id="gbay-items-title">FROM THE BATTLES</h2><span>{availableItems.length} props · Season 1</span></div>
         <p className="gbay-photo-note">Explore the props from Gzone battles. Select one for its story and bidding details.</p>
@@ -148,12 +148,12 @@ function BidPanel({ item, auction, session, checking, unavailable, now, onRefres
   return <div className="gbay-bid-panel">
     <p>{auction?.current_pence != null ? 'Current bid' : 'Starting bid'}</p><div className="gbay-big-price">{money(auction?.current_pence ?? auction?.starting_pence ?? 99)}<span>{auction ? `${auction.bid_count} bids` : 'From 99p'}</span></div>
     {timingMessage && <p className="gbay-ending">{timingMessage}</p>}
-    {success && <p className="gbay-success" role="status"><Check size={17} /> {success} <Link to="/backstage/settings">View my bids</Link></p>}
+    {success && <p className="gbay-success" role="status"><Check size={17} /> {success} <Link to="/membership/settings">View my bids</Link></p>}
     {!auction && !unavailable ? <p>Bidding on this item is opening soon.</p>
-      : !session ? <><p className="gbay-signin-copy">Sign in with your Gzone membership to place a bid and keep track of it in your account.</p><Link className="gbay-primary" to="/backstage" onClick={() => rememberMuseumItem(item.id)}><UserRound size={17} /> {checking ? 'Checking membership…' : 'Sign in / join to bid'} <ArrowRight size={17} /></Link></>
+      : !session ? <><p className="gbay-signin-copy">Sign in with your Gzone membership to place a bid and keep track of it in your account.</p><Link className="gbay-primary" to="/membership" onClick={() => rememberMuseumItem(item.id)}><UserRound size={17} /> {checking ? 'Checking membership…' : 'Sign in / join to bid'} <ArrowRight size={17} /></Link></>
       : unavailable ? <p role="status">Live bidding is unavailable. Please retry from the museum page.</p>
-      : !open ? <Link className="gbay-text-link" to="/backstage/settings">View your bidding history <ArrowRight size={14} /></Link>
-      : auction.is_leading ? <p className="gbay-leading"><Check size={17} /> You hold the highest bid. Follow it in <Link to="/backstage/settings">your settings</Link>.</p>
+      : !open ? <Link className="gbay-text-link" to="/membership/settings">View your bidding history <ArrowRight size={14} /></Link>
+      : auction.is_leading ? <p className="gbay-leading"><Check size={17} /> You hold the highest bid. Follow it in <Link to="/membership/settings">your settings</Link>.</p>
       : review !== null ? <div className="gbay-confirm"><h3>CONFIRM YOUR BID</h3><p>You’re bidding <strong>{money(review)}</strong> for <strong>{item.name}</strong>. This bid will be registered against your Gzone account.</p><p>Just for fun — no commitment to buy and no payment taken.</p><button className="gbay-primary" disabled={busy || review !== min} onClick={submit}>{busy ? 'Saving your bid…' : `Confirm ${money(review)} bid`}</button>{review !== min && <p role="alert" className="gbay-error">The next bid is now {money(min)}. Go back to use the updated amount.</p>}<button className="gbay-text-link" disabled={busy} onClick={() => setReview(null)}>Back</button></div>
       : <div><p className="gbay-small">Just for fun. No commitment to buy. Each new bid goes up by 20p.</p><button className="gbay-primary" onClick={() => { setError(''); setReview(min); }}>Bid {money(min)} <ArrowRight size={17} /></button></div>}
 

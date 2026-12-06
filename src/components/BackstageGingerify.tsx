@@ -13,7 +13,7 @@ export default function BackstageGingerify() {
       <h3 id="gingerify-title">Fifty Shades <em>of Jay.</em></h3>
       <p>Ever wondered if you could pull off ginger?<br />Step into the Ginga Cam and find your shade.</p>
       <div className="gingerify-card-bottom">
-        <Link className="gingerify-card-button" to="/backstage/gingerify">GINGERIFY ME <ArrowUpRight size={19} aria-hidden="true" /></Link>
+        <Link className="gingerify-card-button" to="/membership/gingerify">GINGERIFY ME <ArrowUpRight size={19} aria-hidden="true" /></Link>
         <span className="gingerify-card-privacy"><ShieldCheck size={16} aria-hidden="true" /> Only on your device.<br />No recordings. No uploads.</span>
       </div>
     </div>

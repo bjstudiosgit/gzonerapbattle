@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/backstage/:path*", "destination": "/membership/:path*", "permanent": true },
     { "source": "/lost-property", "destination": "/museum", "permanent": true },
     { "source": "/gingabay", "destination": "/museum", "permanent": true },
     { "source": "/freestyle", "destination": "/battles", "permanent": true },

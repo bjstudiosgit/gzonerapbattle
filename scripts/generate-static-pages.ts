@@ -36,7 +36,7 @@ for (const person of [...hosts, ...judges]) {
 }
 
 const aliases: Record<string, string> = {
-  "/promo": "/flyers", "/staff": "/whoswho", "/battles/mc": "/whoswho", "/vote": "/backstage",
+  "/promo": "/flyers", "/staff": "/whoswho", "/battles/mc": "/whoswho", "/vote": "/membership",
   "/gzone-street-freestyles": "/outside", "/GzoneStreetFreestyles": "/outside", "/gzonestreetfreestyles": "/outside", "/street": "/outside",
   "/cyphers": "/outside", "/gzone-cyphers": "/outside", "/gzonecyphers": "/outside", "/cypher": "/outside",
   "/royal-rumble": "/battles", "/royalrumble": "/battles", "/RoyalRumble": "/battles", "/freestyle": "/battles", "/1flaymr": "/1flaymah",

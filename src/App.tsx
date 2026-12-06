@@ -38,6 +38,11 @@ const PhotosPage = lazy(() => import("./pages/PhotosPage"));
 const BattleDetail = lazy(() => import("./pages/BattleDetail"));
 const LostProperty = lazy(() => import("./components/LostProperty"));
 const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
+function LegacyMembershipRedirect() {
+  const { pathname, search, hash } = useLocation();
+  return <Navigate to={`${pathname.replace(/^\/backstage/i, "/membership")}${search}${hash}`} replace />;
+}
+
 const BackstagePage = lazy(() => import("./pages/BackstagePage"));
 const GingerifyPage = lazy(() => import("./pages/GingerifyPage"));
 const VotePage = lazy(() => import("./pages/VotePage"));
@@ -47,7 +52,7 @@ const Outside = lazy(() => import("./pages/Outside"));
 function LegacyVoteRedirect() {
   const { search, hash } = useLocation();
   const view = new URLSearchParams(search).get("view");
-  const target = view === "admin" || view === "display" ? "/backstage/voting" : "/backstage";
+  const target = view === "admin" || view === "display" ? "/membership/voting" : "/membership";
   return <Navigate to={`${target}${search}${hash}`} replace />;
 }
 
@@ -216,10 +221,11 @@ function Main() {
           <Route path="/museum" element={<LostProperty />} />
           <Route path="/gingabay" element={<Navigate to={{ pathname: "/museum", search: window.location.search }} replace />} />
           <Route path="/privacy" element={<PrivacyPage />} />
-          <Route path="/backstage" element={<BackstagePage />} />
-          <Route path="/backstage/gingerify" element={<GingerifyPage />} />
-          <Route path="/backstage/settings" element={<BackstagePage />} />
-          <Route path="/backstage/voting" element={<VotePage />} />
+          <Route path="/backstage/*" element={<LegacyMembershipRedirect />} />
+          <Route path="/membership" element={<BackstagePage />} />
+          <Route path="/membership/gingerify" element={<GingerifyPage />} />
+          <Route path="/membership/settings" element={<BackstagePage />} />
+          <Route path="/membership/voting" element={<VotePage />} />
           <Route path="/vote" element={<LegacyVoteRedirect />} />
           <Route path="/vote/live" element={<VoteLivePage />} />
           <Route path="/outside" element={<Outside />} />

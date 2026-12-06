@@ -11,7 +11,7 @@ import { museumReturnKey, pendingMuseumReturn } from "../lib/museumAuctions";
 type Props = { session: BackstageSession; busy: boolean; onSignOut: () => void; signOutError: string; children: (profile: BackstageProfile) => ReactNode };
 
 export default function BackstageAccount({ session, busy, onSignOut, signOutError, children }: Props) {
-  const settingsOpen = useLocation().pathname === "/backstage/settings";
+  const settingsOpen = useLocation().pathname === "/membership/settings";
   const navigate = useNavigate();
   const [profile, setProfile] = useState<BackstageProfile | null>(null);
   const [loading, setLoading] = useState(true);
@@ -37,7 +37,7 @@ export default function BackstageAccount({ session, busy, onSignOut, signOutErro
     setLoading(true);
     setProfileError("");
     getBackstageProfile().then(next => { if (active) setProfile(next); })
-      .catch(() => { if (active) setProfileError("Your profile couldn’t load. Try again to open Backstage."); })
+      .catch(() => { if (active) setProfileError("Your profile couldn’t load. Try again to open your membership."); })
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, [session.user.id, retry]);
@@ -84,19 +84,19 @@ export default function BackstageAccount({ session, busy, onSignOut, signOutErro
 
   function finishSetup(next: BackstageProfile) {
     setProfile(next);
-    navigate("/backstage", { replace: true });
+    navigate("/membership", { replace: true });
   }
 
   return <>
     <header className="backstage-member-header">
       <div>
-        <h1>{settingsOpen ? <>YOUR <em>SETTINGS.</em></> : <>WELCOME <em>BACKSTAGE.</em></>}</h1>
+        <h1>{settingsOpen ? <>YOUR <em>SETTINGS.</em></> : <>WELCOME <em>MEMBERS.</em></>}</h1>
         <p>{profile ? <span className="backstage-identity">@{profile.username}</span> : !settingsOpen && "One last thing. What should we call you?"}</p>
       </div>
       <nav className="backstage-account-actions" aria-label="Member account">
         {profile && (settingsOpen
-          ? <Link className="backstage-secondary" to="/backstage"><ArrowLeft size={16} /> BACK TO VIDEOS</Link>
-          : <Link className="backstage-secondary" to="/backstage/settings"><Settings size={16} /> SETTINGS</Link>)}
+          ? <Link className="backstage-secondary" to="/membership"><ArrowLeft size={16} /> BACK TO VIDEOS</Link>
+          : <Link className="backstage-secondary" to="/membership/settings"><Settings size={16} /> SETTINGS</Link>)}
         <button className="backstage-secondary" onClick={onSignOut} disabled={busy}><LogOut size={16} /> SIGN OUT</button>
       </nav>
     </header>

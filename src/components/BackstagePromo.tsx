@@ -7,14 +7,14 @@ export default function BackstagePromo() {
       <div className="relative grid md:grid-cols-[1.3fr_1fr]">
         <div className="relative z-10 p-7 sm:p-10 lg:p-14">
           <p className="text-[10px] font-black tracking-[0.22em] uppercase mb-5">NEW · THE GZONE MEMBERS’ AREA</p>
-          <h2 id="backstage-promo-title" className="font-display text-6xl sm:text-7xl lg:text-8xl leading-[0.95] uppercase">The battle ends.<br /><span className="text-[#fff2dc]">Backstage begins.</span></h2>
+          <h2 id="backstage-promo-title" className="font-display text-6xl sm:text-7xl lg:text-8xl leading-[0.95] uppercase">The battle ends.<br /><span className="text-[#fff2dc]">Join the GZone.</span></h2>
           <p className="mt-6 max-w-lg text-sm sm:text-base leading-relaxed">Raw reactions. Ginger transformations. Unfiltered chat. Get inside and see the other side of Gzone.</p>
           <ul className="flex flex-wrap gap-x-5 gap-y-3 mt-6 text-xs font-bold">
             <li className="flex items-center gap-2"><Play size={16} aria-hidden="true" /> Ginga Reactions</li>
             <li className="flex items-center gap-2"><Camera size={16} aria-hidden="true" /> Ginga Cam</li>
             <li className="flex items-center gap-2"><MessageSquare size={16} aria-hidden="true" /> Gingahoo chat</li>
           </ul>
-          <Link to="/backstage" className="inline-flex items-center justify-center gap-6 mt-8 px-7 py-4 rounded bg-[#24170f] text-[#fff2dc] hover:bg-[#49301e] transition-colors text-xs font-black tracking-widest">ENTER BACKSTAGE <ArrowUpRight size={20} aria-hidden="true" /></Link>
+          <Link to="/membership" className="inline-flex items-center justify-center gap-6 mt-8 px-7 py-4 rounded bg-[#24170f] text-[#fff2dc] hover:bg-[#49301e] transition-colors text-xs font-black tracking-widest">EXPLORE MEMBERSHIP <ArrowUpRight size={20} aria-hidden="true" /></Link>
           <p className="mt-3 text-[11px] text-[#583016]">Sign in with Google · Adults only</p>
         </div>
         <div className="relative min-h-64 md:min-h-full overflow-hidden bg-[#21170f]">

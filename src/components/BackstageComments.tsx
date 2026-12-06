@@ -87,7 +87,7 @@ export default function BackstageComments() {
     </li>)}</ol>}
     {deleteNotice && <p className="backstage-account-success" role="status">{deleteNotice}</p>}
     {loading && <p className="backstage-comments-note" role="status">Loading your comments…</p>}
-    {!loading && !error && !messages.length && !hasMore && <div className="backstage-comments-empty"><MessageSquare size={28} aria-hidden="true" /><p>No comments yet.<br />Your first take belongs in Gingahoo.</p><Link to="/backstage">JOIN THE CHAT <span aria-hidden="true">↗</span></Link></div>}
+    {!loading && !error && !messages.length && !hasMore && <div className="backstage-comments-empty"><MessageSquare size={28} aria-hidden="true" /><p>No comments yet.<br />Your first take belongs in Gingahoo.</p><Link to="/membership">JOIN THE CHAT <span aria-hidden="true">↗</span></Link></div>}
     {error && <div className="backstage-comments-note"><p className="backstage-account-error" role="alert">{error}</p><button className="backstage-secondary" disabled={loading || deleting !== null} onClick={() => messages.length ? void loadMore() : setRefresh(value => value + 1)}>TRY AGAIN</button></div>}
     {hasMore && !error && <button className="backstage-secondary backstage-comments-more" disabled={loading || deleting !== null} onClick={loadMore}>{loading ? "LOADING…" : "LOAD OLDER COMMENTS"}</button>}
   </aside>;
