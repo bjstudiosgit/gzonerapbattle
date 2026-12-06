@@ -98,13 +98,15 @@ export const novemberBattles: Battle[] = [
     "date": "14 Nov 2026",
     "winner": "deeno",
     "resultLabel": "Official Result",
-    "isUnreleased": true,
-    "isInProduction": true,
+    "isUnreleased": false,
+    "isInProduction": false,
     "isPlaceholder": false,
+    "videoUrl": "https://www.youtube-nocookie.com/embed/cYzYYFZRzcU",
+    "views": "5.3K",
     "episode": "1x33",
     "league": "season1",
     "flyer": "/flyers/deenovskime.png",
-    "summary": "Deeno vs K.I.M.E took place in Season 1, episode 1x33, on 14 November 2026 at Peacocks Boxing, Canning Town. The video is in production."
+    "summary": "The 14 November 2026 main event at Peacocks Boxing went three rounds. K.I.M.E. flipped Deeno's Viking image into a Shrek punch, while Deeno answered with a basketball name scheme and tore through a copy of the event flyer for his final-round payoff. Deeno took the official win after a crowd vote."
   },
   {
     "id": "37",
