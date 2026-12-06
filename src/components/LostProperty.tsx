@@ -98,7 +98,7 @@ export default function LostProperty() {
     <div className="gbay-shell">
       <header className="gbay-header">
         <div className="gbay-brand"><h1>GZone <span>Museum</span><span className="gbay-dot">.</span></h1><span className="gbay-beta">BETA</span></div>
-        <div className="gbay-intro"><h2>FIND IT. BID ON IT. EXPLAIN IT LATER.</h2><p>Welcome to gingaBay — bid on authentic props used in Gzone battles. Fancy Tymeless’s fake beard, Btizz’s melon, or Gramz’s balloons and flowers? Get involved from <strong>99p</strong>, with bids rising just <strong>20p</strong> at a time. Sign in, pick your piece of Gzone history, and outbid your mates.</p></div>
+        <div className="gbay-intro"><h2>FIND IT. BID ON IT. EXPLAIN IT LATER.</h2><p>Welcome to the GZone Museum — bid on authentic props used in Gzone battles. Fancy Tymeless’s fake beard, Btizz’s melon, or Gramz’s balloons and flowers? Get involved from <strong>99p</strong>, with bids rising just <strong>20p</strong> at a time. Sign in, pick your piece of Gzone history, and outbid your mates.</p></div>
       </header>
       <div className="gbay-members-strip"><Gavel size={19} /><p>{session ? 'Your bids are saved to your Gzone account.' : 'Bidding requires a Gzone membership. Join with Google; no payment details are collected.'}</p><Link to="/backstage/settings">{session ? 'View my bids' : 'Sign in / join Gzone'} <ArrowRight size={15} /></Link></div>
       <section aria-labelledby="gbay-items-title" className="gbay-catalogue">
