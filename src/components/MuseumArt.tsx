@@ -3,7 +3,7 @@ import { FileText, Image, KeyRound, Smartphone, Package, ShoppingBag, FlaskConic
 import type { MuseumItem } from '../data/museum';
 
 export const revisionSheetPhotos = [
-  { src: '/museum/key-stage-revision-sheets-battle-cutout.webp', label: 'Sheet 1' },
+  { src: '/museum/key-stage-revision-sheets-battle-photo.webp', label: 'Sheet 1' },
   { src: '/museum/key-stage-revision-sheets-battle-cutout-2.webp', label: 'Sheet 2' },
 ];
 
@@ -172,7 +172,7 @@ export function getMuseumItemReference(item: MuseumItem, imageIndex = 0): { src:
     return { src: '/museum/trojan-condom-battle.webp', alt: 'Performer holding the condom wrapper during the battle', isBattlePhoto: true };
   }
   if (name === 'Tymeless Lime') {
-    return { src: '/museum/tymeless-lime-battle-duo.webp', alt: 'Two battle participants with the lime held up', isBattlePhoto: true };
+    return { src: '/museum/tymeless-lime-battle-photo.webp', alt: 'Tymeless holding the lime during his battle with K.I.M.E.', isBattlePhoto: true };
   }
   if (name === 'Key Stage 2 Mathematics Sheet') {
     return { src: '/museum/key-stage-mathematics-sheet-cutout.webp', alt: 'Performer holding the Mathematics sheet during the battle', isBattlePhoto: true };
