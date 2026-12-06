@@ -33,6 +33,7 @@ export interface NotableBar {
 export const novemberTicketUrl = "https://www.eventbrite.co.uk/e/the-gzone-rap-battle-league-tickets-2003436461387";
 
 export const decemberBattleDate = "18 Dec 2026";
+export const decemberTicketUrl = "https://www.eventbrite.co.uk/e/the-gzone-rap-battle-tickets-2005221442313";
 
 export const decemberBattles: Battle[] = [
   { id: "39", slug: "roman-vs-1flaymah", mc1: "roman", mc2: "1flaymr", title: "Roman vs 1FLAYMAH", episode: "1x36", flyer: "/flyers/romanvs1flaymah.png" },
@@ -47,7 +48,7 @@ export const decemberBattles: Battle[] = [
   date: decemberBattleDate,
   league: battle.episode === "RR3" ? "royal-rumble" : battle.episode === "Fx2" ? "freestyle" : "season1",
   isUnreleased: true,
-  ticketsOnSaleSoon: true,
+  ticketUrl: decemberTicketUrl,
 }));
 
 export const novemberBattles: Battle[] = [

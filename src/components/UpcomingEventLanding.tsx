@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useReducedMotion } from "motion/react";
 import { Link } from "react-router-dom";
-import { decemberBattles } from "../data/battles";
+import { decemberBattles, decemberTicketUrl } from "../data/battles";
 
 const flyers = decemberBattles.filter((battle) => battle.flyer);
 
@@ -32,7 +32,14 @@ export const UpcomingEventLanding = () => {
               </li>
             ))}
           </ul>
-          <p className="text-zinc-400 mt-5">Tickets on sale soon.</p>
+          <a
+            href={decemberTicketUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex mt-5 rounded-lg bg-brand px-5 py-3 font-bold uppercase text-black transition-colors hover:bg-white"
+          >
+            Tickets on sale now
+          </a>
           <div className="flex flex-wrap gap-6 mt-6 text-brand font-bold uppercase">
             <Link to="/events" className="hover:text-white">View events</Link>
             <Link to="/flyers" className="hover:text-white">View all flyers</Link>
