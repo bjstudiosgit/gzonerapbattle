@@ -60,7 +60,7 @@ export const novemberBattles: Battle[] = [
     "title": "Mello vs Ryno",
     "props": [{ "name": "Mello word card", "user": "Ryno", "icon": "📝" }],
     "videoUrl": "https://www.youtube-nocookie.com/embed/fDJw2IaMSzo",
-    "views": "8.3K",
+    "views": "11.7K",
     "date": "14 Nov 2026",
     "winner": "ryno",
     "resultLabel": "Official Result",
@@ -85,6 +85,7 @@ export const novemberBattles: Battle[] = [
     "isInProduction": false,
     "isPlaceholder": false,
     "videoUrl": "https://www.youtube-nocookie.com/embed/mEQhR5rYnbA",
+    "views": "4.8K",
     "episode": "1x32",
     "league": "season1",
     "flyer": "/flyers/princvsdeluxx.png",
@@ -114,17 +115,18 @@ export const novemberBattles: Battle[] = [
     "slug": "tricky-vs-7wxve",
     "mc1": "tricky",
     "mc2": "7wxve",
-    "title": "Tricky vs 7wxve",
+    "title": "Trickyy vs 7WXVE",
+    "videoUrl": "https://www.youtube-nocookie.com/embed/UpZAKiPQhMw",
     "date": "14 Nov 2026",
     "winner": "tricky",
     "resultLabel": "Official Result",
-    "isUnreleased": true,
-    "isInProduction": true,
+    "isUnreleased": false,
+    "isInProduction": false,
     "isPlaceholder": false,
     "episode": "1x34",
     "league": "season1",
     "flyer": "/flyers/trickyvs7wxve.png",
-    "summary": "Tricky vs 7wxve took place in Season 1, episode 1x34, on 14 November 2026 at Peacocks Boxing, Canning Town. The video is in production."
+    "summary": "Trickyy and 7WXVE opened the 14 November card with three rounds at Peacocks Boxing in Canning Town. Both had to reset in the opener as the sound levels were adjusted. Trickyy's second-round alphabet scheme built to W for the win and three Zs for the sleep punch, and he brought back his Drop Mic angle in the third. 7WXVE found his cleanest rhythm on bassline in round two before switching to grime and turning the 246-mile journey into a send-home punch. Trickyy took the official win after a crowd vote."
   },
   {
     "id": "38",
@@ -154,7 +156,7 @@ export const battles: Battle[] = [
     "title": "Deeno vs Tapped24",
     "date": "25 Dec 2025",
     "videoUrl": "https://www.youtube-nocookie.com/embed/09ZD_UjdoVw",
-    "views": "56.6K",
+    "views": "56.8K",
     "winner": "deeno",
     "isMainEvent": true,
     "props": [
@@ -170,7 +172,7 @@ export const battles: Battle[] = [
     "title": "PR1NC3 vs Roman",
     "date": "1 Jan 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/QByqdZAF3L0",
-    "views": "29.8K",
+    "views": "29.9K",
     "winner": "roman"
   },
   {
@@ -192,7 +194,7 @@ export const battles: Battle[] = [
     "title": "LDN Mikez vs 2MWAD",
     "date": "15 Jan 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/NEiGspeXLYM",
-    "views": "25.1K",
+    "views": "25.2K",
     "winner": "ldn-mikez"
   },
   {
@@ -203,7 +205,7 @@ export const battles: Battle[] = [
     "title": "CJ Zino vs Proty",
     "date": "15 Feb 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/T0zo6YgfxB4",
-    "views": "12.0K",
+    "views": "12.1K",
     "winner": "proty",
     "episode": "1x5"
   },
@@ -239,7 +241,7 @@ export const battles: Battle[] = [
     "title": "2MWAD vs Ryno",
     "date": "19 Feb 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/HfO3UR_Zeyk",
-    "views": "28.7K",
+    "views": "29.0K",
     "winner": "ryno",
     "episode": "1x8",
     "props": [
@@ -254,7 +256,7 @@ export const battles: Battle[] = [
     "title": "Tapped24 vs Roman",
     "date": "4 Mar 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/OGagI2K6StY",
-    "views": "26.0K",
+    "views": "26.2K",
     "winner": "roman",
     "episode": "1x9",
     "props": [
@@ -270,7 +272,7 @@ export const battles: Battle[] = [
     "title": "Tapped24 vs AJNA",
     "date": "19 Mar 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/oUDDrQtoTHM",
-    "views": "15.4K",
+    "views": "15.5K",
     "winner": "ajna",
     "props": [
       { "name": "Pack of baby wipes", "user": "Tapped24", "icon": "🧼" }
@@ -284,7 +286,7 @@ export const battles: Battle[] = [
     "title": "Ryno vs Tymeless",
     "date": "26 Mar 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/Omge-TNTrhQ",
-    "views": "18.8K",
+    "views": "19.1K",
     "winner": "tymeless",
     "props": [
       { "name": "Alleged photo of Ryno kissing a man", "user": "Tymeless", "icon": "📸" },
@@ -305,7 +307,7 @@ export const battles: Battle[] = [
     "title": "PR1NC3 vs NattyEBK",
     "date": "2 Apr 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/Rs3kTPbnUm4",
-    "views": "9.4K",
+    "views": "9.5K",
     "winner": "nattyebk",
     "episode": "1x12",
     "props": [
@@ -382,7 +384,7 @@ export const battles: Battle[] = [
     "title": "Ryno vs Roman",
     "date": "7 May 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/eNusiS3fDhw",
-    "views": "14.7K",
+    "views": "14.9K",
     "winner": "roman",
     "isUnreleased": false,
     "isPlaceholder": false,
@@ -396,7 +398,7 @@ export const battles: Battle[] = [
     "title": "Deeno vs Badee Harz",
     "date": "23 May 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/yCkMZvg-cUg",
-    "views": "43.0K",
+    "views": "43.3K",
     "winner": "deeno",
     "props": [
       { "name": "A bag with 0.1 gram of crack", "user": "Deeno", "icon": "💎" },
@@ -414,7 +416,7 @@ export const battles: Battle[] = [
     "title": "Deeno vs Tymeless",
     "date": "19 Jun 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/JoW3ZGND5YM",
-    "views": "52.0K",
+    "views": "52.4K",
     "winner": "tymeless",
     "props": [
       { "name": "Toilet plunger", "user": "TymeLess", "icon": "🪠" },
@@ -449,7 +451,7 @@ export const battles: Battle[] = [
     "title": "NattyEBK vs Z.K",
     "date": "13 Jun 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/ayTTSuKB168",
-    "views": "5.3K",
+    "views": "5.4K",
     "winner": "nattyebk",
     "isUnreleased": false,
     "isPlaceholder": false,
@@ -467,7 +469,7 @@ export const battles: Battle[] = [
     "title": "Deeno vs Btizz",
     "date": "1 Aug 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/SOt1dtGOdoA",
-    "views": "9.5K",
+    "views": "9.7K",
     "winner": "deeno",
     "isPlaceholder": false,
     "episode": "1x22",
@@ -503,7 +505,7 @@ export const battles: Battle[] = [
     "title": "Deeno vs Afrodon",
     "date": "1 Aug 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/_lObp_xBr20",
-    "views": "8.1K",
+    "views": "8.2K",
     "winner": "deeno",
     "isPlaceholder": false,
     "episode": "Fx1",
@@ -518,7 +520,7 @@ export const battles: Battle[] = [
     "date": "29 Aug 2026",
     "releaseDate": "2026-09-11T13:00:06-07:00",
     "videoUrl": "https://www.youtube-nocookie.com/embed/4uYGPr_RZ1I",
-    "views": "14.3K",
+    "views": "14.5K",
     "winner": "1flaymr",
     "resultLabel": "Official Result",
     "isUnreleased": false,
@@ -535,7 +537,7 @@ export const battles: Battle[] = [
     "date": "29 Aug 2026",
     "releaseDate": "2026-09-18T12:00:00-07:00",
     "videoUrl": "https://www.youtube-nocookie.com/embed/s3ez2EAfov0",
-    "views": "14.0K",
+    "views": "14.2K",
     "winner": "deeno",
     "resultLabel": "Official Result",
     "isUnreleased": false,
@@ -555,7 +557,7 @@ export const battles: Battle[] = [
     "date": "29 Aug 2026",
     "releaseDate": "2026-09-27T00:00:00+01:00",
     "videoUrl": "https://www.youtube-nocookie.com/embed/Gk0V3bWjv2w",
-    "views": "10.6K",
+    "views": "10.7K",
     "winner": "zk",
     "resultLabel": "Official Result",
     "isUnreleased": false,
@@ -574,7 +576,7 @@ export const battles: Battle[] = [
     "title": "Tymeless vs K.I.M.E",
     "date": "26 Sep 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/JYLCFI0nYuU",
-    "views": "9.3K",
+    "views": "9.7K",
     "winner": "tymeless",
     "resultLabel": "Official Result",
     "isUnreleased": false,
@@ -600,7 +602,7 @@ export const battles: Battle[] = [
     "date": "26 Sep 2026",
     "releaseDate": "2026-10-31T12:00:15Z",
     "videoUrl": "https://www.youtube-nocookie.com/embed/xj8fvKvWc9M",
-    "views": "8.7K",
+    "views": "9.0K",
     "winner": "btizz",
     "resultLabel": "Official Result",
     "isUnreleased": false,
@@ -623,7 +625,7 @@ export const battles: Battle[] = [
     "date": "02 Oct 2026",
     "releaseDate": "2026-10-02T19:00:00+01:00",
     "videoUrl": "https://www.youtube-nocookie.com/embed/oAgeLuYN344",
-    "views": "19.8K",
+    "views": "20.4K",
     "winner": "roman",
     "resultLabel": "Official Result",
     "isUnreleased": false,
@@ -642,7 +644,7 @@ export const battles: Battle[] = [
     "title": "Royal Rumble EP1: The Royal Rumble",
     "date": "4 Sept 2026",
     "videoUrl": "https://www.youtube-nocookie.com/embed/d5YMlQZdNO4",
-    "views": "108.3K",
+    "views": "108.5K",
     "isPlaceholder": false,
     "isUnreleased": false,
     "episode": "EP1",
@@ -658,7 +660,7 @@ export const battles: Battle[] = [
     "mc2": "",
     "title": "Royal Rumble EP2: Day of Reckoning",
     "videoUrl": "https://www.youtube-nocookie.com/embed/Cjh9PfQYe44",
-    "views": "10.7K",
+    "views": "10.8K",
     "isPlaceholder": false,
     "isUnreleased": false,
     "episode": "EP2",
@@ -678,7 +680,7 @@ export const battles: Battle[] = [
     "isPlaceholder": false,
     "episode": "1x28",
     "videoUrl": "https://www.youtube-nocookie.com/embed/nIlog2sd0eY",
-    "views": "6.8K",
+    "views": "7.0K",
     "flyer": "/flyers/september-26-2026-1flaymah-vs-zk.png",
     "summary": "Z.K and 1Flaymah opened the night at Peacocks Boxing with three rounds of personal jokes, punchlines and crowd-stopping reloads. Z.K brought Grimsby pride, scaffolding references and a run of comparisons ranging from the Jackson 5 to a Primark mannequin, while reminding the room he was chasing a third straight win. 1Flaymah answered with dancehall delivery, an alphabet scheme and a Bruno Fernandes punchline, before closing with a zombie-killer flip on Z.K's name. The host kept the energy moving through the pull-ups, and the final audience vote gave 1Flaymah the win."
   },
@@ -690,7 +692,7 @@ export const seasonOneBattles = battles.filter((battle) => battle.league !== "fr
 export const freestyleBattles = battles.filter((battle) => battle.league === "freestyle");
 export const royalRumbleBattles = battles.filter((battle) => battle.league === "royal-rumble");
 
-export const lastUpdated = "23 Nov 2026";
+export const lastUpdated = "5 Dec 2026";
 
 export const tapped24NotableBars: NotableBar[] = [
   {

@@ -12,7 +12,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "Vxk1x9BKPUs",
     videoUrl: "https://www.youtube.com/watch?v=Vxk1x9BKPUs",
-    views: "602",
+    views: "607",
   },
   {
     id: "ep2",
@@ -22,7 +22,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "sKrMgvf3IBI",
     videoUrl: "https://www.youtube.com/watch?v=sKrMgvf3IBI",
-    views: "6.6K",
+    views: "6.7K",
   },
   {
     id: "ep3",
@@ -42,7 +42,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "g3XHI940boA",
     videoUrl: "https://www.youtube.com/watch?v=g3XHI940boA",
-    views: "543",
+    views: "547",
   },
   {
     id: "ep5",
@@ -52,7 +52,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "OMdxdbUuXko",
     videoUrl: "https://www.youtube.com/watch?v=OMdxdbUuXko",
-    views: "624",
+    views: "625",
   },
   {
     id: "ep6",
@@ -62,7 +62,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "h_wUxCFaKc8",
     videoUrl: "https://www.youtube.com/watch?v=h_wUxCFaKc8",
-    views: "591",
+    views: "593",
   },
   {
     id: "ep7",
@@ -72,7 +72,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "lycEg4YcZjE",
     videoUrl: "https://www.youtube.com/watch?v=lycEg4YcZjE",
-    views: "464",
+    views: "468",
   },
   {
     id: "ep8",
@@ -82,7 +82,7 @@ export const initialStreetEpisodes = [
     location: "Peacocks Gym, Canning Town",
     videoId: "5L22b72sVqw",
     videoUrl: "https://www.youtube.com/watch?v=5L22b72sVqw",
-    views: "428",
+    views: "442",
   },
 ];
 

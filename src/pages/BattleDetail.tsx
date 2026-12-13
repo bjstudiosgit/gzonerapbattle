@@ -483,6 +483,62 @@ export default function BattleDetail() {
             )}
 
             {/* Clash Summary for Deeno vs Tapped24 */}
+            {battle.slug === 'tricky-vs-7wxve' && (
+              <>
+                <section className="bg-zinc-900/30 p-8 md:p-10 rounded-3xl border border-white/10 relative overflow-hidden">
+                  <div className="absolute top-0 left-0 w-1 h-full bg-brand" />
+                  <h2 className="text-3xl font-display uppercase text-white mb-8 flex items-center gap-4"><span className="w-8 h-1 bg-brand" />Clash Summary</h2>
+                  <div className="prose prose-invert prose-zinc max-w-none prose-lg space-y-8 text-zinc-300 leading-relaxed font-light">
+                    <p>Episode 34 opened the 14 November card at Peacocks Boxing in Canning Town. The host introduced Trickyy for his first actual battle on the platform, while 7WXVE came in looking to answer a previous loss. Over three rounds on beats, Trickyy repeatedly questioned 7WXVE&apos;s standing with other MCs and 7WXVE answered with jokes about Trickyy&apos;s appearance, clothes and online talk.</p>
+                    <p>Trickyy&apos;s first round took several runs at the same opening before the beat and vocals were turned up. The pocket that followed moved from the tenner-for-food joke and the half-a-ten-for-a-fiver line into the cypher and ZK references. The clipped rhymes in the match-fit and back-of-the-pack run gave the first round its strongest stretch once he got going.</p>
+                    <p>7WXVE opened by putting the boxing ring into the verse and mentioned a planned ZK prop that fell through. His own opening needed several starts. He acknowledged the previous loss and used the promise that he would get through this one as a way back into the round. The mango and jungle images gave his later run a shared rhyme ending.</p>
+                    <p>Trickyy gave his second a clearer finish with the alphabet sequence. The crowd had a pattern to follow before W became the win and the repeated Zs turned into a sleep punch. 7WXVE answered on bassline, with a Barry D shout-out and a longer run of internal rhymes. The counterfeit, count and counter sequence was his cleanest wordplay, and the Captain Jack image led into a direct flip on Trickyy&apos;s name.</p>
+                    <p>The four-by-four beat carried into Trickyy&apos;s third. After a reset he moved through the kaleidoscope and styrofoam images and brought Drop Mic back as a literal instruction about holding the microphone. 7WXVE switched to grime for his closing turn. The 246-mile line gave his travel punch a concrete setup, and he later returned to the giraffe and bath sequence from his first.</p>
+                    <p>Ginga Jay called for a crowd reaction for each MC, and the official GZone result went to Trickyy. His alphabet finish and the returning Drop Mic joke gave the later rounds two clear moments to remember. 7WXVE&apos;s bassline round was his most sustained answer, with the beat and rhyme patterns carrying him through a longer stretch of material.</p>
+                  </div>
+                </section>
+
+                <section className="bg-zinc-900/30 p-8 md:p-10 rounded-3xl border border-white/10 relative overflow-hidden">
+                  <div className="absolute top-0 left-0 w-1 h-full bg-brand" />
+                  <h2 className="text-3xl font-display uppercase text-white mb-8 flex items-center gap-4"><span className="w-8 h-1 bg-brand" />Round Structure</h2>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {[
+                      ["Round 1 - Trickyy", "From the tenner to the cypher", "Sound adjustments interrupt the opening. The food and money jokes lead into ZK, being cut out of the cypher, and the match-fit rhyme run."],
+                      ["Round 1 - 7WXVE", "The boxing ring sets the scene", "The venue supplies the opening challenge. The missed prop and previous loss become part of the verse before the longer mango and jungle run."],
+                      ["Round 2 - Trickyy", "The alphabet gives the round a finish", "The Drop Mic reference sets up a later callback. The alphabet supplies the round's clearest structure, ending with W for the win and Z for sleep."],
+                      ["Round 2 - 7WXVE", "Bassline gives the rhymes room", "The Barry D shout-out introduces the change of beat. Counterfeits, count and counter form an internal rhyme pocket before Captain Jack and the name flip close the turn."],
+                      ["Round 3 - Trickyy", "Drop Mic returns as a literal punch", "The four-by-four continues. After the restart, kaleidoscope and styrofoam give the round its visual punches before the microphone callback."],
+                      ["Round 3 - 7WXVE", "Grime and the long trip home", "The change of beat brings out the 246-mile punch. After further breaks, 7WXVE settles into the bear, sheep and beat rhyme run and revisits the giraffe and bath material."]
+                    ].map(([round, focus, detail]) => (
+                      <article key={round} className="bg-zinc-950/70 border border-white/10 rounded-2xl p-6">
+                        <p className="text-brand text-xs font-black uppercase tracking-[0.2em] mb-2">{round}</p>
+                        <h3 className="text-xl font-display uppercase text-white mb-4">{focus}</h3>
+                        <p className="text-zinc-400 leading-relaxed font-light">{detail}</p>
+                      </article>
+                    ))}
+                  </div>
+                </section>
+
+                <section className="bg-zinc-900/30 p-8 md:p-10 rounded-3xl border border-white/10 relative overflow-hidden">
+                  <div className="absolute top-0 left-0 w-1 h-full bg-brand" />
+                  <h2 className="text-3xl font-display uppercase text-white mb-8 flex items-center gap-4"><span className="w-8 h-1 bg-brand" />Rebuttals, Callbacks &amp; Evolving Material</h2>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {[
+                      ["The previous loss becomes shared material", "Trickyy brings up ZK to put 7WXVE on the back foot. 7WXVE mentions a planned ZK prop and acknowledges his own previous loss when restarting the opening."],
+                      ["Drop Mic becomes a literal instruction", "Trickyy's second-round dropped-twice line sets up the third-round request that 7WXVE hold on to the microphone."],
+                      ["The four-by-four carries into round three", "The DJ keeps the bassline going after 7WXVE's second round. Trickyy opens his third on that rhythm, then 7WXVE asks for grime to finish."],
+                      ["7WXVE returns to the giraffe and bath run", "The appearance and hygiene rhymes from his first make another appearance at the end of his third, giving the close a recognisable callback."]
+                    ].map(([title, detail]) => (
+                      <article key={title} className="rounded-2xl border border-white/10 bg-zinc-950/70 p-6">
+                        <h3 className="text-xl font-display uppercase text-brand mb-3">{title}</h3>
+                        <p className="text-zinc-400 leading-relaxed font-light">{detail}</p>
+                      </article>
+                    ))}
+                  </div>
+                </section>
+              </>
+            )}
+
             {battle.slug === 'deeno-vs-tapped24' && (
               <section className="bg-zinc-900/30 p-8 md:p-10 rounded-3xl border border-white/10 relative overflow-hidden">
                 <div className="absolute top-0 left-0 w-1 h-full bg-brand" />
@@ -3417,6 +3473,9 @@ export default function BattleDetail() {
                       ] : battle.slug === 'deeno-vs-tymeless' ? [
                         ["Deeno", "Deeno treated the main event as a defence of territory. The opening house claim, security language, headlock reference, age pressure, and dismissal of TymeLess's battle record all argued that the visitor did not belong above the established GZone figure.|His best writing was tailored and connected. GTA, Big Smoke, CJ, final mission, game over, and replay formed the clearest second-round scheme, while time, no reverse, William, Froot Loops, Special K, Cheerio and serial killer gave the third a strong opponent-specific route.|Episode 11 supplied part of his research. Ryno had already used William, time concepts, parenting criticism, and racism allegations against TymeLess; Deeno changed the wording but reused those established pressure points. The weekday question also created the opening for TymeLess's later stepfather reversal.|Deeno remained forceful through a noisy battle, but stops and material selection weakened his control. The lemonade line was a genuine attempt to answer the fruit props, yet the stumble prevented it from replacing TymeLess's motif. His clean technical peaks kept the clash competitive, but they did not connect across all three rounds as completely as TymeLess's performance."],
                         ["TymeLess", "TymeLess built the stronger complete performance by treating the clash as one developing story rather than a collection of isolated punches. He first pretended that his own stomach was hurting and let the room believe him, then exposed the complaint as the setup for a toilet scheme about Deeno. The toilet became Deeno's false throne, and the throne became a challenge to ownership of GZone.|His strongest battle instinct was transformation. Grey hair became the silver fox, the recent Tapped24 and Grams incident became headlock material, Ryno's flow became part of the toilet cadence, and Deeno's parenting attack became a third-round stepfather performance aimed directly at Deeno's son.|The visual writing gave every round recognisable anchors. The plunger completed the opening narrative; Keith Lemon expanded into three physical lemons; and Prince Harry, Paul Scholes, Weasley, Simon Pegg, Shaun of the Dead, the Sugar Puff Monster and Ginga Jay turned Deeno's appearance into a recurring character.|TymeLess controlled reaction better through pauses, reloads, repetition, room involvement, misdirection, and delayed payoff. The third lemon resolved material introduced much earlier, while the crowd decision confirmed that the connected performance had outweighed Deeno's stronger individual technical passages."]
+                      ] : battle.slug === 'tricky-vs-7wxve' ? [
+                        ["Trickyy", "Trickyy's opening leaned on short, clipped punches and callbacks to ZK and Drop Mic. The first round took a few runs to settle while the beat and vocal levels were adjusted.|His clearest stretch came in round two. The alphabet scheme gave the crowd a pattern to follow, building to W for the win and a repeated Z for the sleep punch. In the third, he returned to the dropped-microphone angle and used image-heavy punches to close."],
+                        ["7WXVE", "7WXVE opened by playing off the boxing ring and acknowledging his previous loss. His second round on bassline was his strongest sustained pocket, with internal rhymes and a direct flip on Trickyy's name.|He switched to grime for the third and used the 246-mile journey as the setup for a send-home punch. Restarts broke up parts of his delivery, but the beat changes showed his range."]
                       ] : [[mc1?.name || battle.mc1, ""], [mc2?.name || battle.mc2, ""]]).map(([name, analysis]) => (
                         <article key={name} className="min-h-40 bg-zinc-950/70 border border-white/10 rounded-2xl p-6 md:p-8">
                           <h3 className="text-2xl font-display uppercase text-brand mb-6">{name}</h3>
@@ -4654,6 +4713,31 @@ export default function BattleDetail() {
                           ["Deeno, your mum's name's Kelly ... This one's a kill shot: Machine Gun Kelly ... That's why everyone says R. Kelly.", "Kelly is repeated through two celebrity names. The first supports weapon imagery; the second completes the deliberately offensive family sequence."],
                           ["She looks like Miss Trunchbull from Matilda.", "The Matilda character supplies an immediate visual comparison inside the third-round attack on Deeno's mother."],
                           ["Here it is: lemon number three. The real reason I brought lemons in the clash — if you get lemon, then you'll get squeezed.", "The final reveal counts the props, recalls every earlier appearance, and completes the battle-long setup with a simple pressure payoff. The image becomes shorthand for TymeLess's official win."]
+                        ]]
+                      ] : battle.slug === 'tricky-vs-7wxve' ? [
+                        ["Trickyy", [
+                          ["Here's a ten sheet for some food, you can have that.", "Trickyy turns a thinness joke into a mock offer of charity, making the insult sound like an aside to his opponent."],
+                          ["Half of a ten for a fiver.", "The small-time haggling joke undercuts 7WXVE's tougher talk by making the supposed negotiation sound pointless."],
+                          ["Man's getting cut straight out of the cipher.", "The opening run shifts from taking shots at 7WXVE's money to questioning his standing with other MCs."],
+                          ["ZK took it easy this time.", "Trickyy uses 7WXVE's previous clash with ZK as a benchmark and claims the pressure will be different here."],
+                          ["Not match fit, make man backflip back to the back of the pack quick.", "The short vowels and repeated consonants keep the run moving while the sporting language pushes 7WXVE down the pecking order."],
+                          ["Drop Mic, but not once. He got dropped twice.", "Round two turns the Drop Mic reference into a double meaning, setting up the literal microphone callback in round three."],
+                          ["Clash me, you ain't gonna get no W … Z, Z, Z.", "The alphabet sequence lands on W for a win, then acts out the sleep punch with repeated Zs."],
+                          ["Now you ain't funny, got no money, looking hungry.", "Trickyy strings three short rhymes together before returning to the appearance jokes he opened with."],
+                          ["Got him looking like a kaleidoscope.", "The kaleidoscope gives his third-round punch a distinctive image, followed by the idea of leaving his opponent in pieces."],
+                          ["Please just do your best to try and not drop the microphone.", "The polite delivery makes the last Drop Mic callback sound like an instruction given across the ring."]
+                        ]],
+                        ["7WXVE", [
+                          ["We're in a boxing ring, but trust you don't wanna try boxing, man.", "7WXVE makes the venue the opening setup and challenges Trickyy to carry the talk into the ring."],
+                          ["I come on my own so the props didn't land.", "He mentions the intended ZK prop even though it fell through, explaining the missing visual inside the verse."],
+                          ["G-Zone, I won't flop this time … I lost last time.", "He brings up his previous result himself and uses the repeated phrase as a reset after a broken opening."],
+                          ["He's movin' fruity, comin' on a mango ting.", "Mango continues the run of short images built around the recurring 'ting' ending."],
+                          ["You're a rat, don't think that your plan worked.", "The rat image gives the first round a short, direct accusation amid its longer rhyme runs."],
+                          ["You ain't got fresh grip, counterfeits … I'm a counter quick.", "The bassline round links counterfeit clothing, counting and countering through a tight sound pattern."],
+                          ["The flow's sharp like a sword in the back. I come from Chef, that's north of the map.", "The sword comparison flows into a Sheffield reference, fitting the northern bassline pocket he introduces before the round."],
+                          ["The ship's going down like Captain Jack's … You might be called Tricky, but the chat won't last.", "The sinking-ship image leads into a direct name flip to close his bassline round."],
+                          ["You come 246 miles just to get sent home in a box.", "The grime round gives the travel angle a precise number, turning the long trip into the setup for a short punch."],
+                          ["When I touch mic, I be tearing a beat.", "The line sits inside the late bear, sheep and beat rhyme run as 7WXVE finds a more regular cadence after the restarts."]
                         ]]
                       ] : [[mc1?.name || battle.mc1, []], [mc2?.name || battle.mc2, []]]) as [string, string[][]][]).map(([name, bars]) => (
                         <article key={name} className="min-h-40 bg-zinc-950/70 border border-white/10 rounded-2xl p-6 md:p-8">
@@ -5971,6 +6055,9 @@ export default function BattleDetail() {
                 ] : battle.slug === 'deeno-vs-tymeless' ? [
                   ["Deeno", "Territory framing::The opening house claim and later run-this language present Deeno as the established GZone figure defending his position.|League callback::The Tapped24 and Grams headlock incident becomes evidence for how Deeno says he would react to physical pressure.|Inherited Episode 11 angles::William, time writing, parenting criticism, and racism allegations develop routes previously used by Ryno against TymeLess.|Gaming structure::Most Wanted, GTA, Big Smoke, CJ, final mission, game over, and replay create his strongest connected scheme.|Third-round sound chain::Froot Loops, Special K, Cheerio and serial killer turn cereal names into violent wordplay.|Live counter attempt::Lemonade directly answers the fruit props, but the stumble stops the rebuttal from taking ownership of the image.|Best quality::His cleanest writing is tailored to TymeLess's name, history, and established vulnerabilities.|Main weakness::Restarts and heavier personals interrupt the stronger technical routes."],
                   ["TymeLess", "Room misdirection::TymeLess pretends that his own stomach hurts, lets the room believe the complaint, and then reveals it as the setup for Crohn's disease, IBS, squeezing, locked toilets, the plunger, and taking-the-piss material about Deeno.|Status transformation::The toilet seat becomes Deeno's false throne before TymeLess claims the GZone house for himself.|Prop evolution::The physical-object style used against Ryno develops into a plunger, photograph, and three lemons that organise whole passages.|Angle reversal::Grey hair becomes the silver fox, while Deeno's parenting attack becomes a stepfather performance addressed to Deeno's son.|Room involvement::Ginga Jay, reloads, reactions, and repeated props make the people around the ring part of the writing.|Battle-long payoff::Keith Lemon becomes real lemons, survives the lemonade counter, and resolves through the third-lemon squeezing punch.|Forward legacy::Episode 22 reuses the official result, lemons, Simon Pegg, and the house dispute against Deeno.|Winning edge::Stronger structure, clearer recurring images, and better crowd connection carry the decision."]
+                ] : battle.slug === 'tricky-vs-7wxve' ? [
+                  ["Trickyy", "Alphabet scheme::The letters give the crowd a clear route from the setup to the W and Z payoffs.|Callbacks::ZK, Drop Mic and the dropped microphone connect material across rounds."],
+                  ["7WXVE", "Beat transitions::Bassline gives him room for longer rhyme runs before the switch to grime in round three.|Venue and travel angles::The boxing-ring opener and the 246-mile punch ground his attacks in this matchup."]
                 ] : [[mc1?.name || battle.mc1, ""], [mc2?.name || battle.mc2, ""]]).map(([name, highlights]) => (
                   <div key={name} className="mb-6 pb-6 border-b border-white/10 last:mb-0 last:pb-0 last:border-0">
                     <h4 className="text-brand font-display uppercase text-lg mb-2">{name}</h4>

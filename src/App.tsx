@@ -126,6 +126,20 @@ function Home() {
               allowFullScreen
             />
           </div>
+          <p className="mt-8 mb-8 text-zinc-400 text-sm sm:text-base leading-relaxed">
+            SHAI LAMAR || UNCONDITIONAL LOVE || OFFICIAL MUSIC VIDEO
+          </p>
+          <div className="relative w-full aspect-video rounded-sm sm:rounded-lg overflow-hidden border border-white/10 bg-[#050505]">
+            <iframe
+              className="w-full h-full border-0"
+              src="https://www.youtube-nocookie.com/embed/9-Sx_esNwp0"
+              title="SHAI LAMAR || UNCONDITIONAL LOVE || OFFICIAL MUSIC VIDEO"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
         </div>
       </section>
       <RecentBattles />
