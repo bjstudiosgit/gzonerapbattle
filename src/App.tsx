@@ -13,6 +13,7 @@ import { defaultDescription, defaultSocialImage, siteOrigin, staticPages } from 
 
 const Footer = lazy(() => import("./components/Footer"));
 const ArenaAtmosphere = lazy(() => import("./components/ArenaAtmosphere"));
+const ChristmasSnow = lazy(() => import("./components/ChristmasSnow"));
 const IntroVideo = lazy(() => import("./components/IntroVideo"));
 const FeaturedVideo = lazy(() => import("./components/FeaturedVideo"));
 const SeasonOneComplete = lazy(() => import("./components/SeasonOneComplete"));
@@ -199,6 +200,11 @@ function Main() {
       {showAtmosphere && !isStandaloneVoteLive && (
         <Suspense fallback={null}>
           <ArenaAtmosphere />
+        </Suspense>
+      )}
+      {!isStandaloneVoteLive && (
+        <Suspense fallback={null}>
+          <ChristmasSnow />
         </Suspense>
       )}
       {!isStandaloneVoteLive && <Navbar />}
