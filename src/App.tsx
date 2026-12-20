@@ -15,9 +15,7 @@ const Footer = lazy(() => import("./components/Footer"));
 const ArenaAtmosphere = lazy(() => import("./components/ArenaAtmosphere"));
 const IntroVideo = lazy(() => import("./components/IntroVideo"));
 const FeaturedVideo = lazy(() => import("./components/FeaturedVideo"));
-const UpcomingEventLanding = lazy(() =>
-  import("./components/UpcomingEventLanding").then((module) => ({ default: module.UpcomingEventLanding }))
-);
+const SeasonOneComplete = lazy(() => import("./components/SeasonOneComplete"));
 const RecentBattles = lazy(() => import("./components/RecentBattles"));
 const MCBios = lazy(() => import("./components/MCBios"));
 const LostPropertyPreview = lazy(() => import("./components/LostPropertyPreview"));
@@ -102,7 +100,7 @@ function Home() {
   return (
     <main className={showIntro ? "" : "pt-28 md:pt-32"}>
       <FeaturedVideo />
-      <UpcomingEventLanding />
+      <SeasonOneComplete />
       <BackstagePromo />
       <LostPropertyPreview />
       <section className="relative w-full overflow-hidden pt-6 pb-16 sm:pt-10 md:pb-24">

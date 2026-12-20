@@ -14,7 +14,7 @@ export const staticPages: SitePage[] = [
   { path: "/photos", title: "Photos | Gzone", description: "Explore photos from Gzone rap battle events." },
   { path: "/map", title: "MC Map | Gzone", description: "Discover Gzone MCs on the map." },
   { path: "/flyers", title: "Flyers | Gzone Rap Battle League", description: "Browse and download official Gzone Rap Battle event flyers and clash posters." },
-  { path: "/apply", title: "Apply | Gzone", description: "Apply to battle at Gzone." },
+  { path: "/apply", title: "Apply | Gzone", description: "Season 2 is coming in 2027. Audition for Gzone Season 2 or Street Edition by messaging @thegzonerbl on Instagram." },
   { path: "/membership", title: "Membership | The Gzone", description: "The Gzone members’ area. Sign in for exclusive videos, behind-the-scenes footage and updates from the crew." },
   { path: "/museum", title: "GZone Museum | The Gzone", description: "The props. The punchlines. Bid on a piece of Gzone history from 99p. Sign in with your Gzone membership and track your bids in settings." },
   { path: "/privacy", title: "Privacy Policy | Gzone", description: "Read the Gzone privacy policy." },

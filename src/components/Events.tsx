@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { Calendar, MapPin, Star, Ticket } from "lucide-react";
 import { Link } from "react-router-dom";
 import { flyerImage } from "../lib/images";
-import { decemberBattles, decemberBattleDate, decemberTicketUrl, novemberBattles } from "../data/battles";
+import { decemberBattles, decemberBattleDate, novemberBattles } from "../data/battles";
 
 const defaultEventImage = "/gzonebattlemay.png";
 const aprilShowdownEventImage = flyerImage("/flyers/26thAprilall.png", "event");
@@ -180,15 +180,14 @@ const events = [
     title: "G ZONE: 18TH DECEMBER",
     date: decemberBattleDate,
     location: "Peacocks Boxing, Canning Town",
-    price: "TICKETS ON SALE NOW",
-    ticketLink: decemberTicketUrl,
+    price: "EVENT COMPLETE",
     image: decemberBattles.find((battle) => battle.flyer)?.flyer ?? defaultEventImage,
     images: decemberBattles.flatMap((battle) => battle.flyer ? [battle.flyer] : []),
-    description: "Five Season 1 battles, Deeno vs Trickyy in FX2, and Royal Rumble EP3: The Last Man Standing.",
-    isCompleted: false,
+    description: "The 18 December event is complete. Four official Season 1 results have been recorded.",
+    isCompleted: true,
     card: decemberBattles.map((battle) => {
       const [mc1, mc2] = battle.title.split(" vs ");
-      return { episode: battle.episode, mc1, mc2, isMain: false };
+      return { episode: battle.episode, mc1, mc2, winner: battle.winner === battle.mc1 ? mc1 : battle.winner === battle.mc2 ? mc2 : undefined, isMain: false };
     }),
   }
 ];
@@ -401,7 +400,7 @@ export default function Events({ limit }: { limit?: number }) {
               ))}
             </div>
             <p className="text-zinc-400 text-sm md:text-lg max-w-3xl leading-relaxed tracking-tight font-medium opacity-80">
-              The December card is set for 18 December 2026. Tickets are on sale now.
+              The 18 December event is complete. Check the battle card for the official results.
             </p>
           </motion.div>
         </div>
@@ -413,7 +412,7 @@ export default function Events({ limit }: { limit?: number }) {
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
-            {displayedEvents.length === 0 && <p className="text-zinc-400">December battles coming soon.</p>}
+            {displayedEvents.length === 0 && <p className="text-zinc-400">No upcoming events announced yet.</p>}
             {displayedEvents.map((event, index) => (
               <EventCard key={event.id} event={event} index={index} />
             ))}

@@ -36,19 +36,17 @@ export const decemberBattleDate = "18 Dec 2026";
 export const decemberTicketUrl = "https://www.eventbrite.co.uk/e/the-gzone-rap-battle-tickets-2005221442313";
 
 export const decemberBattles: Battle[] = [
-  { id: "39", slug: "roman-vs-1flaymah", mc1: "roman", mc2: "1flaymr", title: "Roman vs 1FLAYMAH", episode: "1x36", flyer: "/flyers/romanvs1flaymah.png" },
-  { id: "40", slug: "cj-zino-vs-deluxx", mc1: "cj-zino", mc2: "deluxx", title: "CJ-Zino vs Deluxx", episode: "1x37", flyer: "/flyers/dec-cjzinovsdeluxx.webp" },
-  { id: "41", slug: "mj-vs-btizz", mc1: "mj", mc2: "btizz", title: "M.J vs Btizz", episode: "1x38", flyer: "/flyers/dec-btizzvsmj.webp" },
-  { id: "44", slug: "afrodon-vs-zk", mc1: "afrodon", mc2: "zk", title: "Afrodon vs Z.K", episode: "1x39", flyer: "/flyers/dec-afrodonvszk.webp" },
-  { id: "45", slug: "prince-vs-yekim", mc1: "pr1nc3", mc2: "yekim", title: "Prince vs Yekim", episode: "1x40", flyer: "/flyers/dec-princevsyekim.webp" },
-  { id: "december-fx2", slug: "deeno-vs-trickyy", mc1: "deeno", mc2: "tricky", title: "Deeno vs Trickyy", episode: "Fx2", flyer: "/flyers/dec-deenovstrickyyy.webp" },
-  { id: "46", slug: "royal-rumble-ep3", mc1: "", mc2: "", title: "Royal Rumble EP3: The Last Man Standing", episode: "RR3" },
+  { id: "39", slug: "roman-vs-1flaymah", mc1: "roman", mc2: "1flaymr", title: "Roman vs 1FLAYMAH", episode: "1x36", flyer: "/flyers/romanvs1flaymah.png", winner: "roman", resultLabel: "Official Result" },
+  { id: "40", slug: "cj-zino-vs-deluxx", mc1: "cj-zino", mc2: "deluxx", title: "CJ-Zino vs Deluxx", episode: "1x37", flyer: "/flyers/dec-cjzinovsdeluxx.webp", winner: "cj-zino", resultLabel: "Official Result" },
+  { id: "41", slug: "mj-vs-btizz", mc1: "mj", mc2: "btizz", title: "M.J vs Btizz", episode: "1x38", flyer: "/flyers/dec-btizzvsmj.webp", winner: "btizz", resultLabel: "Official Result" },
+  { id: "44", slug: "afrodon-vs-zk", mc1: "afrodon", mc2: "zk", title: "Afrodon vs Z.K", episode: "1x39", flyer: "/flyers/dec-afrodonvszk.webp", winner: "zk", resultLabel: "Official Result" },
+  { id: "december-fx2", slug: "deeno-vs-trickyy", mc1: "deeno", mc2: "tricky", title: "Deeno vs Trickyy", episode: "Fx2", flyer: "/flyers/dec-deenovstrickyyy.webp", winner: "deeno", resultLabel: "Official Result" },
 ].map((battle) => ({
   ...battle,
   date: decemberBattleDate,
-  league: battle.episode === "RR3" ? "royal-rumble" : battle.episode === "Fx2" ? "freestyle" : "season1",
+  league: battle.episode === "Fx2" ? "freestyle" : "season1",
   isUnreleased: true,
-  ticketUrl: decemberTicketUrl,
+  isInProduction: true,
 }));
 
 export const novemberBattles: Battle[] = [
