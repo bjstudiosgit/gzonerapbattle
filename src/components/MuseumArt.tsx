@@ -12,12 +12,41 @@ export const gravePhotos = [
   { src: '/museum/btizz-grave-photo-cutout.webp', label: 'Close-up' },
 ];
 
+export const trickyyPropMoneyPhotos = [
+  { src: '/museum/trickyy-prop-money-front.jpg', label: 'Front' },
+  { src: '/museum/trickyy-prop-money-back.jpg', label: 'Back' },
+];
+
 export function getMuseumItemReference(item: MuseumItem, imageIndex = 0): { src: string; alt: string; isBattlePhoto?: boolean } | null {
   const name = item.name;
   const slug = item.battleSlug;
   const user = item.user;
 
   // Multi-image exhibits
+  if (name === 'GZone £10 Prop Money') {
+    const photo = trickyyPropMoneyPhotos[imageIndex] ?? trickyyPropMoneyPhotos[0];
+    return {
+      src: photo.src,
+      alt: imageIndex === 1
+        ? 'Back of Trickyy’s custom GZone £10 specimen prop note featuring Deeno'
+        : 'Front of Trickyy’s custom GZone £10 specimen prop note featuring Ginga Jay',
+      isBattlePhoto: true,
+    };
+  }
+  if (name === 'Nitboy 3.0 photo') {
+    return {
+      src: '/museum/trickyy-nitboy-3-0-photo.jpg',
+      alt: 'Nitboy 3.0 photo prop used by Trickyy against 7WXVE',
+      isBattlePhoto: true,
+    };
+  }
+  if (name === 'Microphone') {
+    return {
+      src: '/museum/trickyy-microphone-battle.jpg',
+      alt: 'Trickyy dropping the prop microphone during his battle against 7WXVE',
+      isBattlePhoto: true,
+    };
+  }
   if (name === 'Mello word card') return { src: '/museum/ryno-mello-word-card.png', alt: 'Ryno pointing to the Mello word card during his battle with Mello', isBattlePhoto: true };
   if (name === 'Mock headstone photograph bearing Btizz’s name') {
     const photo = gravePhotos[imageIndex] ?? gravePhotos[0];

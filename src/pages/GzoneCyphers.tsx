@@ -35,7 +35,7 @@ export const initialCypherEpisodes: CypherEpisode[] = [
     videoId: "LwiRdIpkwNs",
     videoUrl: "https://www.youtube.com/watch?v=LwiRdIpkwNs&t=34s",
     startTime: 34,
-    views: "9.4K",
+    views: "9.5K",
   },
   {
     id: "feb-2026",

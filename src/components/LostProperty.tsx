@@ -5,7 +5,7 @@ import { Helmet } from 'react-helmet-async';
 import { museumItems, type MuseumItem } from '../data/museum';
 import { getBackstageSession, watchBackstageSession, type BackstageSession } from '../lib/backstage';
 import { auctionOpen, getMuseumAuctions, minimumBid, money, placeMuseumBid, rememberMuseumItem, type MuseumAuction } from '../lib/museumAuctions';
-import MuseumArt, { getMuseumItemReference, gravePhotos, revisionSheetPhotos } from './MuseumArt';
+import MuseumArt, { getMuseumItemReference, gravePhotos, revisionSheetPhotos, trickyyPropMoneyPhotos } from './MuseumArt';
 import './museum.css';
 
 const restricted = (item: MuseumItem) => /\bcrack\b/i.test(item.name);
@@ -75,7 +75,7 @@ export default function LostProperty() {
     setParams({ item: item.id }, { preventScrollReset: true });
   }
   const activeAuction = auctions.find(auction => auction.item_id === selected?.id);
-  const detailPhotos = selected?.name === 'Key Stage 2 English Revision Sheets' ? revisionSheetPhotos : selected?.name === 'Mock headstone photograph bearing Btizz’s name' ? gravePhotos : null;
+  const detailPhotos = selected?.name === 'Key Stage 2 English Revision Sheets' ? revisionSheetPhotos : selected?.name === 'Mock headstone photograph bearing Btizz’s name' ? gravePhotos : selected?.name === 'GZone £10 Prop Money' ? trickyyPropMoneyPhotos : null;
   const availableItems = museumItems.filter(item => !restricted(item));
   const unavailableItems = museumItems.filter(restricted);
   function renderItem(item: MuseumItem) {
@@ -100,7 +100,7 @@ export default function LostProperty() {
         <div className="gbay-brand"><h1>GZone <span>Museum</span><span className="gbay-dot">.</span></h1><span className="gbay-beta">BETA</span></div>
         <div className="gbay-intro"><h2>FIND IT. BID ON IT. EXPLAIN IT LATER.</h2><p>Welcome to the GZone Museum — bid on authentic props used in Gzone battles. Fancy Tymeless’s fake beard, Btizz’s melon, or Gramz’s balloons and flowers? Get involved from <strong>99p</strong>, with bids rising just <strong>20p</strong> at a time. Sign in, pick your piece of Gzone history, and outbid your mates.</p></div>
       </header>
-      <div className="gbay-members-strip"><Gavel size={19} /><p>{session ? 'Your bids are saved to your Gzone account.' : 'Bidding requires a Gzone membership. Join with Google; no payment details are collected.'}</p><Link to="/membership/settings">{session ? 'View my bids' : 'Sign in / join Gzone'} <ArrowRight size={15} /></Link></div>
+      <div className="gbay-members-strip"><Gavel size={19} />{session && <p>Your bids are saved to your Gzone account.</p>}<Link to="/membership/settings">{session ? 'View my bids' : 'Sign in / join Gzone'} <ArrowRight size={15} /></Link></div>
       <section aria-labelledby="gbay-items-title" className="gbay-catalogue">
         <div className="gbay-section-title"><h2 id="gbay-items-title">FROM THE BATTLES</h2><span>{availableItems.length} props · Season 1</span></div>
         <p className="gbay-photo-note">Explore the props from Gzone battles. Select one for its story and bidding details.</p>
@@ -114,7 +114,7 @@ export default function LostProperty() {
     </div>
     <dialog ref={dialog} onClose={close} onClick={event => { if (event.target === event.currentTarget) close(); }} className="gbay-dialog" aria-labelledby="gbay-lot-title">
       <button className="gbay-close" aria-label="Close item" onClick={close}><X size={22} /></button>
-      {selected && <div className="gbay-detail"><div><MuseumArt item={selected} photo={activeAuction?.image_url} imageIndex={photoIndex} />{detailPhotos && !activeAuction?.image_url && <div className="gbay-sheet-gallery" role="group" aria-label={`${selected.name} photos`}>{detailPhotos.map((photo, index) => <button key={photo.src} type="button" className={index === photoIndex ? 'is-selected' : ''} aria-pressed={index === photoIndex} onClick={() => setPhotoIndex(index)}><img src={photo.src} alt="" /><span>{photo.label}</span></button>)}</div>}<p className="gbay-photo-note">{activeAuction?.image_url ? 'See the condition details before bidding.' : selected.name === 'Key Stage 2 English Revision Sheets' ? 'Battle photos showing the sheets in use. See condition details before bidding.' : selected.name === 'Mock headstone photograph bearing Btizz’s name' ? 'Battle and close-up views of the print. See condition details before bidding.' : getMuseumItemReference(selected, photoIndex)?.isBattlePhoto ? 'Battle photo showing the prop in use. See condition details before bidding.' : 'Illustration, not a photograph of the actual item.'}</p><Link className="gbay-watch" to={`/battle/${selected.battleSlug}`}>Watch the battle <ExternalLink size={14} /></Link></div><div className="gbay-detail-copy"><h2 id="gbay-lot-title">{selected.name}</h2><p className="gbay-owner">Used by <strong>{selected.user}</strong></p><p className="gbay-battle">{selected.battleTitle}</p>
+      {selected && <div className="gbay-detail"><div><MuseumArt item={selected} photo={activeAuction?.image_url} imageIndex={photoIndex} />{detailPhotos && !activeAuction?.image_url && <div className="gbay-sheet-gallery" role="group" aria-label={`${selected.name} photos`}>{detailPhotos.map((photo, index) => <button key={photo.src} type="button" className={index === photoIndex ? 'is-selected' : ''} aria-pressed={index === photoIndex} onClick={() => setPhotoIndex(index)}><img src={photo.src} alt="" /><span>{photo.label}</span></button>)}</div>}<p className="gbay-photo-note">{activeAuction?.image_url ? 'See the condition details before bidding.' : selected.name === 'Key Stage 2 English Revision Sheets' ? 'Battle photos showing the sheets in use. See condition details before bidding.' : selected.name === 'Mock headstone photograph bearing Btizz’s name' ? 'Battle and close-up views of the print. See condition details before bidding.' : selected.name === 'GZone £10 Prop Money' ? 'Front and back views of the custom GZone £10 specimen prop note. See condition details before bidding.' : getMuseumItemReference(selected, photoIndex)?.isBattlePhoto ? 'Battle photo showing the prop in use. See condition details before bidding.' : 'Illustration, not a photograph of the actual item.'}</p><Link className="gbay-watch" to={`/battle/${selected.battleSlug}`}>Watch the battle <ExternalLink size={14} /></Link></div><div className="gbay-detail-copy"><h2 id="gbay-lot-title">{selected.name}</h2><p className="gbay-owner">Used by <strong>{selected.user}</strong></p><p className="gbay-battle">{selected.battleTitle}</p>
         {restricted(selected) && <div className="gbay-police-handover"><div><strong>Handed to the Metropolitan Police.</strong><p>The image stays in the museum. The original was handed to the Met.</p></div></div>}
         <BidPanel key={`${selected.id}:${session?.user.id ?? 'guest'}`} item={selected} auction={activeAuction} session={session} checking={authChecking} unavailable={Boolean(loadError) || loading} now={now} onRefresh={() => setRetry(value => value + 1)} />
         {authError && <p role="alert" className="gbay-error">{authError}</p>}
@@ -150,7 +150,7 @@ function BidPanel({ item, auction, session, checking, unavailable, now, onRefres
     {timingMessage && <p className="gbay-ending">{timingMessage}</p>}
     {success && <p className="gbay-success" role="status"><Check size={17} /> {success} <Link to="/membership/settings">View my bids</Link></p>}
     {!auction && !unavailable ? <p>Bidding on this item is opening soon.</p>
-      : !session ? <><p className="gbay-signin-copy">Sign in with your Gzone membership to place a bid and keep track of it in your account.</p><Link className="gbay-primary" to="/membership" onClick={() => rememberMuseumItem(item.id)}><UserRound size={17} /> {checking ? 'Checking membership…' : 'Sign in / join to bid'} <ArrowRight size={17} /></Link></>
+      : !session ? <><p className="gbay-signin-copy">Sign in with your Gmail account to place a bid and keep track of it in your account.</p><Link className="gbay-primary" to="/membership" onClick={() => rememberMuseumItem(item.id)}><UserRound size={17} /> {checking ? 'Checking membership…' : 'Sign in / join to bid'} <ArrowRight size={17} /></Link></>
       : unavailable ? <p role="status">Live bidding is unavailable. Please retry from the museum page.</p>
       : !open ? <Link className="gbay-text-link" to="/membership/settings">View your bidding history <ArrowRight size={14} /></Link>
       : auction.is_leading ? <p className="gbay-leading"><Check size={17} /> You hold the highest bid. Follow it in <Link to="/membership/settings">your settings</Link>.</p>

@@ -31,6 +31,8 @@ const SevenWxveVsZkHighlights = lazy(() =>
   import("../components/SevenWxveVsZkSummary").then((module) => ({ default: module.SevenWxveVsZkHighlights }))
 );
 const PrinceVsDeluxxSummary = lazy(() => import("../components/PrinceVsDeluxxSummary"));
+const BtizzVsYekimSummary = lazy(() => import("../components/BtizzVsYekimSummary"));
+const DeenoVsTrickyySummary = lazy(() => import("../components/DeenoVsTrickyySummary"));
 const MelloVsRynoSummary = lazy(() => import("../components/MelloVsRynoSummary").then(module => ({ default: module.MelloVsRynoSummary })));
 const DeenoVsKimeSummary = lazy(() =>
   import("../components/DeenoVsKimeSummary").then((module) => ({ default: module.DeenoVsKimeSummary }))
@@ -370,6 +372,8 @@ export default function BattleDetail() {
 
             <Suspense fallback={null}>
               {battle.slug === 'prince-vs-deluxx' && <PrinceVsDeluxxSummary />}
+              {battle.slug === 'btizz-vs-yekim' && <BtizzVsYekimSummary />}
+              {battle.slug === 'deeno-vs-trickyy' && <DeenoVsTrickyySummary />}
               {battle.slug === 'mello-vs-ryno' && <MelloVsRynoSummary />}
               {battle.slug === 'tymeless-vs-kime' && <TymelessVsKimeSummary props={battle.props} />}
               {battle.slug === 'deeno-vs-kime' && <DeenoVsKimeSummary />}
@@ -495,6 +499,24 @@ export default function BattleDetail() {
                     <p>Trickyy gave his second a clearer finish with the alphabet sequence. The crowd had a pattern to follow before W became the win and the repeated Zs turned into a sleep punch. 7WXVE answered on bassline, with a Barry D shout-out and a longer run of internal rhymes. The counterfeit, count and counter sequence was his cleanest wordplay, and the Captain Jack image led into a direct flip on Trickyy&apos;s name.</p>
                     <p>The four-by-four beat carried into Trickyy&apos;s third. After a reset he moved through the kaleidoscope and styrofoam images and brought Drop Mic back as a literal instruction about holding the microphone. 7WXVE switched to grime for his closing turn. The 246-mile line gave his travel punch a concrete setup, and he later returned to the giraffe and bath sequence from his first.</p>
                     <p>Ginga Jay called for a crowd reaction for each MC, and the official GZone result went to Trickyy. His alphabet finish and the returning Drop Mic joke gave the later rounds two clear moments to remember. 7WXVE&apos;s bassline round was his most sustained answer, with the beat and rhyme patterns carrying him through a longer stretch of material.</p>
+                  </div>
+
+                  {/* Props Used Section */}
+                  <div className="mt-12 p-6 bg-zinc-950 border-2 border-brand/30 rounded-xl shadow-lg">
+                    <h3 className="text-brand font-display uppercase tracking-widest text-sm mb-6">Evidence: Props Used</h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      {battle.props?.map((prop) => (
+                        <div key={`${prop.user}-${prop.name}`} className="flex items-center gap-4 md:col-span-2">
+                          <div className="w-16 h-16 bg-zinc-800 rounded-lg flex items-center justify-center border border-zinc-700 shrink-0">
+                            <span className="text-2xl">{prop.icon}</span>
+                          </div>
+                          <div className="min-w-0">
+                            <p className="text-white font-bold md:whitespace-nowrap">{prop.name}</p>
+                            <p className="text-zinc-400 text-xs">Used by {prop.user}</p>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </section>
 
@@ -3457,7 +3479,7 @@ export default function BattleDetail() {
               </>
             )}
 
-            {!isUpcoming && battle.slug !== 'deeno-vs-kime' && battle.slug !== 'prince-vs-deluxx' && battle.slug !== 'mello-vs-ryno' && battle.slug !== 'tymeless-vs-kime' && battle.slug !== 'marni-gramz-vs-btizz' && battle.slug !== 'btizz-vs-marni-gramz' && battle.slug !== 'royal-rumble' && battle.slug !== 'royal-rumble-ep2' && battle.slug !== '7wxve-vs-zk' && battle.slug !== '1flaymah-vs-zk' && battle.slug !== 'badee-harz-vs-1-flaymah' && battle.slug !== 'deeno-vs-cj-zino' && battle.slug !== 'deeno-vs-tapped24' && battle.slug !== 'nattyebk-vs-zk' && battle.slug !== 'zk-vs-cj-zino' && battle.slug !== 'deeno-vs-afrodon' && (
+            {!isUpcoming && battle.slug !== 'deeno-vs-kime' && battle.slug !== 'prince-vs-deluxx' && battle.slug !== 'btizz-vs-yekim' && battle.slug !== 'deeno-vs-trickyy' && battle.slug !== 'mello-vs-ryno' && battle.slug !== 'tymeless-vs-kime' && battle.slug !== 'marni-gramz-vs-btizz' && battle.slug !== 'btizz-vs-marni-gramz' && battle.slug !== 'royal-rumble' && battle.slug !== 'royal-rumble-ep2' && battle.slug !== '7wxve-vs-zk' && battle.slug !== '1flaymah-vs-zk' && battle.slug !== 'badee-harz-vs-1-flaymah' && battle.slug !== 'deeno-vs-cj-zino' && battle.slug !== 'deeno-vs-tapped24' && battle.slug !== 'nattyebk-vs-zk' && battle.slug !== 'zk-vs-cj-zino' && battle.slug !== 'deeno-vs-afrodon' && (
               <>
                 {battle.slug !== 'nattyebk-vs-zk' && battle.slug !== 'cj-zino-vs-1flaymr' && battle.slug !== 'tapped24-vs-roman' && battle.slug !== 'tapped24-vs-ajna' && battle.slug !== 'tapped24-vs-grams' && battle.slug !== 'ryno-vs-tymeless' && battle.slug !== 'pr1nc3-vs-nattyebk' && battle.slug !== 'btizz-vs-cj-zino' && battle.slug !== 'btizz-vs-1flaymr' && battle.slug !== 'cj-zino-vs-proty' && battle.slug !== 'renzo-vs-proty' && battle.slug !== 'ryno-vs-roman' && battle.slug !== 'deluxx-vs-btizz' && battle.slug !== '2mwad-vs-ryno' && battle.slug !== 'deeno-vs-grams' && battle.slug !== 'deeno-vs-badee-harz' && battle.slug !== 'pr1nc3-vs-roman' && battle.slug !== 'ldn-mikez-vs-deluxx' && battle.slug !== 'ldn-mikez-vs-2mwad' && battle.slug !== 'roman-vs-badee-harz' && battle.slug !== 'marni-gramz-vs-btizz' && battle.slug !== 'btizz-vs-marni-gramz' && battle.slug !== 'royal-rumble' && (
                   <section className="bg-zinc-900/30 p-8 md:p-10 rounded-3xl border border-white/10 relative overflow-hidden">
@@ -6044,7 +6066,7 @@ export default function BattleDetail() {
               </div>
             )}
 
-            {!isUpcoming && battle.slug !== 'deeno-vs-kime' && battle.slug !== 'prince-vs-deluxx' && battle.slug !== 'mello-vs-ryno' && battle.slug !== 'tymeless-vs-kime' && battle.slug !== 'royal-rumble-ep2' && battle.slug !== '7wxve-vs-zk' && battle.slug !== '1flaymah-vs-zk' && battle.slug !== 'badee-harz-vs-1-flaymah' && battle.slug !== 'deeno-vs-cj-zino' && battle.slug !== 'zk-vs-cj-zino' && battle.slug !== 'deeno-vs-afrodon' && battle.slug !== 'nattyebk-vs-zk' && battle.slug !== 'deeno-vs-tapped24' && battle.slug !== 'cj-zino-vs-1flaymr' && battle.slug !== 'tapped24-vs-roman' && battle.slug !== 'tapped24-vs-ajna' && battle.slug !== 'tapped24-vs-grams' && battle.slug !== 'ryno-vs-tymeless' && battle.slug !== 'pr1nc3-vs-nattyebk' && battle.slug !== 'btizz-vs-cj-zino' && battle.slug !== 'btizz-vs-1flaymr' && battle.slug !== 'cj-zino-vs-proty' && battle.slug !== 'renzo-vs-proty' && battle.slug !== 'ryno-vs-roman' && battle.slug !== 'deluxx-vs-btizz' && battle.slug !== '2mwad-vs-ryno' && battle.slug !== 'deeno-vs-grams' && battle.slug !== 'deeno-vs-badee-harz' && battle.slug !== 'pr1nc3-vs-roman' && battle.slug !== 'ldn-mikez-vs-deluxx' && battle.slug !== 'ldn-mikez-vs-2mwad' && battle.slug !== 'roman-vs-badee-harz' && (
+            {!isUpcoming && battle.slug !== 'deeno-vs-kime' && battle.slug !== 'prince-vs-deluxx' && battle.slug !== 'btizz-vs-yekim' && battle.slug !== 'deeno-vs-trickyy' && battle.slug !== 'mello-vs-ryno' && battle.slug !== 'tymeless-vs-kime' && battle.slug !== 'royal-rumble-ep2' && battle.slug !== '7wxve-vs-zk' && battle.slug !== '1flaymah-vs-zk' && battle.slug !== 'badee-harz-vs-1-flaymah' && battle.slug !== 'deeno-vs-cj-zino' && battle.slug !== 'zk-vs-cj-zino' && battle.slug !== 'deeno-vs-afrodon' && battle.slug !== 'nattyebk-vs-zk' && battle.slug !== 'deeno-vs-tapped24' && battle.slug !== 'cj-zino-vs-1flaymr' && battle.slug !== 'tapped24-vs-roman' && battle.slug !== 'tapped24-vs-ajna' && battle.slug !== 'tapped24-vs-grams' && battle.slug !== 'ryno-vs-tymeless' && battle.slug !== 'pr1nc3-vs-nattyebk' && battle.slug !== 'btizz-vs-cj-zino' && battle.slug !== 'btizz-vs-1flaymr' && battle.slug !== 'cj-zino-vs-proty' && battle.slug !== 'renzo-vs-proty' && battle.slug !== 'ryno-vs-roman' && battle.slug !== 'deluxx-vs-btizz' && battle.slug !== '2mwad-vs-ryno' && battle.slug !== 'deeno-vs-grams' && battle.slug !== 'deeno-vs-badee-harz' && battle.slug !== 'pr1nc3-vs-roman' && battle.slug !== 'ldn-mikez-vs-deluxx' && battle.slug !== 'ldn-mikez-vs-2mwad' && battle.slug !== 'roman-vs-badee-harz' && (
               <div className="bg-zinc-900/50 p-6 rounded-3xl border border-white/5">
                 <h3 className="text-xl font-display uppercase mb-6 text-white">
                   Key Technical Highlights by MC

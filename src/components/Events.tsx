@@ -165,14 +165,14 @@ const events = [
     title: "G ZONE: 14TH NOVEMBER",
     date: "14th November 2026",
     location: "Peacocks Boxing, Canning Town",
-    price: "EVENT COMPLETE",
+    price: "VIDEOS OUT NOW",
     image: novemberBattles[0].flyer!,
     images: novemberBattles.map((battle) => battle.flyer!),
-    description: "The 14 November event is complete. Five battles are in production.",
+    description: "The 14 November event is complete. All five battles are out now on YouTube.",
     isCompleted: true,
     card: novemberBattles.map((battle) => {
       const [mc1, mc2] = battle.title.split(" vs ");
-      return { episode: battle.episode, mc1, mc2, isMain: false };
+      return { episode: battle.episode, mc1, mc2, winner: battle.winner === battle.mc1 ? mc1 : battle.winner === battle.mc2 ? mc2 : undefined, isMain: false };
     }),
   },
   {
@@ -183,7 +183,7 @@ const events = [
     price: "EVENT COMPLETE",
     image: decemberBattles.find((battle) => battle.flyer)?.flyer ?? defaultEventImage,
     images: decemberBattles.flatMap((battle) => battle.flyer ? [battle.flyer] : []),
-    description: "The 18 December event is complete. Four official Season 1 results have been recorded.",
+    description: "The 18 December event is complete. Deeno vs Trickyy (Fx2) is out now, with the four Season 1 battles in production.",
     isCompleted: true,
     card: decemberBattles.map((battle) => {
       const [mc1, mc2] = battle.title.split(" vs ");

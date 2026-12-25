@@ -1,14 +1,15 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import { Play } from "lucide-react";
-import { seasonOneBattles } from "../data/battles";
+import { freestyleBattles, seasonOneBattles, type Battle } from "../data/battles";
 import { youTubeEmbedUrl, youTubeThumbnailUrl } from "../lib/youtube";
 
 export default function FeaturedVideo() {
   const [isPlaying, setIsPlaying] = useState(false);
-  const releasedBattles = seasonOneBattles
+  const releaseTimestamp = (battle: Battle) => Date.parse(battle.releaseDate ?? battle.date ?? "") || 0;
+  const releasedBattles = [...seasonOneBattles, ...freestyleBattles]
     .filter((battle) => !battle.isUnreleased && !battle.isPlaceholder && Boolean(battle.videoUrl))
-    .sort((a, b) => Number(a.episode?.split("x")[1] || 0) - Number(b.episode?.split("x")[1] || 0));
+    .sort((a, b) => releaseTimestamp(a) - releaseTimestamp(b) || Number(a.episode?.split("x")[1] || 0) - Number(b.episode?.split("x")[1] || 0));
   const featuredBattle = releasedBattles[releasedBattles.length - 1] ?? null;
   const featuredVideoUrl = featuredBattle?.videoUrl ?? "https://www.youtube.com/watch?v=-bKXRy3RxoY";
   const featuredBattleEmbedSrc = youTubeEmbedUrl(featuredVideoUrl, { autoplay: true })
